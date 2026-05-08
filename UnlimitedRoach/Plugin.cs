@@ -15,7 +15,7 @@ public sealed class Plugin : BaseUnityPlugin
 {
     public const string PLUGIN_GUID = "com.prideunique.unlimitedroach";
     public const string PLUGIN_NAME = "UnlimitedRoach";
-    public const string PLUGIN_VERSION = "1.0.0";
+    public const string PLUGIN_VERSION = "1.0.1";
 
     internal new static ManualLogSource Logger { get; private set; } = null!;
 
@@ -117,6 +117,8 @@ public sealed class Plugin : BaseUnityPlugin
 
     private void OnDestroy()
     {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+
         var campaignGM = CL_AssetManager.GetGamemodeAsset("Campaign");
         var chimneyGM = CL_AssetManager.GetGamemodeAsset(" Chimney");
         var chimneyGM2 = CL_AssetManager.GetGamemodeAsset("Chimney");

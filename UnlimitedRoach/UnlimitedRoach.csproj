@@ -6,7 +6,7 @@
     <Product>UnlimitedRoach</Product>
 	<RootNamespace>UnlimitedRoach</RootNamespace>
     <GUID>com.prideunique.unlimitedroach</GUID>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 	<LangVersion>14.0</LangVersion>
 	<WhiteKnuckleDir>Defined in UnlimitedRoach.csproj.user!!</WhiteKnuckleDir> <!-- Ensure that this has BepInEx installed -->
